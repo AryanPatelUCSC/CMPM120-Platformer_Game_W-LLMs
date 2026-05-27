@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echoes of the Vanguard</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        canvas {
+            box-shadow: 0 0 20px black;
+        }
+    </style>
+</head>
+<body>
+    <div style="font-family: 'MedievalSharp'; position: absolute; left: -9999px; visibility: hidden;">Font Loader</div>
+
+    <script src="./lib/phaser.js"></script>
+    
+    <script src="./src/Sprites/Player.js"></script>
+    <script src="./src/Utils/Spawner.js"></script>
+    
+    <script src="./src/Scenes/Load.js"></script>
+    <script src="./src/Scenes/Menu.js"></script>
+    <script src="./src/Scenes/Play.js"></script>
+    <script src="./src/Scenes/GameOver.js"></script>
+    
+    <script src="./src/main.js"></script>
+</body>
+</html>
